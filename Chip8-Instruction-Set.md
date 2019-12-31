@@ -7,7 +7,7 @@ There are 35 instructions in the Chip8 programming language. The opcodes will co
 
 ## Instruction Set Table
 
-|Acronym|Opcode|Description|
+|Mnemonic|Opcode|Description|
 |-------|------|-----------|
 | CLS   | 00E0 | Clear Screen |
 | RET   | 00EE | Return from Subroutine |
