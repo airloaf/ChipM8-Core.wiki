@@ -35,6 +35,7 @@ There are an assortment of 8-bit and 16-bit registers. Of the 8-bit register the
 |VF|8|Status Register|
 |DT|8|Delay Timer at 60 Hz|
 |ST|8|Sound Timer at 60 Hz|
+|SP|8|Stack Pointer|
 |I|16|Holds a Memory Address|
 |PC|16|Current Program Location|
 
