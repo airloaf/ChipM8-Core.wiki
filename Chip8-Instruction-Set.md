@@ -12,25 +12,25 @@ There are 35 instructions in the Chip8 programming language. The opcodes will co
 | CLS   | 00E0 | Clear Screen |
 | RET   | 00EE | Return from Subroutine |
 | OEXE  | 0NNN | Execute machine language Subroutine at NNN. Deprecated |
-| JMP   | 1NNN | Jump to Address NNN |
+| JUMP  | 1NNN | Jump to Address NNN |
 | EXE   | 2NNN | Execute Subroutine at NNN |
 | SEI   | 3XNN | Skip next instruction if the value in register VX equals the immediate value NN |
 | SNEI  | 4XNN | Skip next instruction if the value in register VX is not equal to the immediate value NN |
-| SER   | 5XY0 | Skip next instruction if the value in register VX is equal to VY |
+| SE    | 5XY0 | Skip next instruction if the value in register VX is equal to VY |
 | STRI  | 6XNN | Store the immediate value NN in register VX |
 | ADDI  | 7XNN | Add the immediate value NN to register VX |
-| CPY   | 8XY0 | Copy the value of register VY into register VX |
+| COPY  | 8XY0 | Copy the value of register VY into register VX |
 | OR    | 8XY1 | OR the value of register VX with the value of register VY and store in register VX |
 | AND   | 8XY2 | AND the value of register VX with the value of register VY and store in register VX |
 | XOR   | 8XY3 | XOR the value of register VX with the value of register VY and store in register VX |
 | ADD   | 8XY4 | Add the value of register VY to register VX. VF is set to 01 if a carry occurs, else 00 |
 | SUB   | 8XY5 | Subtract the value of register VY from register VX and store the result in VX. VF is set to 00 when negative, else 01 |
-| SHR   | 8XY6 | Shift register VY right one bit and store the value into VX. VF is set to the shifted out bit |
+| RSH   | 8XY6 | Shift register VY right one bit and store the value into VX. VF is set to the shifted out bit |
 | SUBR  | 8XY7 | Subtract the value of register VX from register VY and store the result in VX. VF is set o 00 when negative, else 01 |
-| SHL   | 8XYE | Shift register VY left one bit and store the value into VX. VF is set to the shifted out bit |
-| SNER  | 9XY0 | Skip next instruction if the value in register VX is not equal to the value in register VY |
-| STR  | ANNN | Store the memory address NNN in register I |
-| JMPO  | BNNN | Jump to address NNN offset by the value in V0 |
+| LSH   | 8XYE | Shift register VY left one bit and store the value into VX. VF is set to the shifted out bit |
+| SNE   | 9XY0 | Skip next instruction if the value in register VX is not equal to the value in register VY |
+| STR   | ANNN | Store the memory address NNN in register I |
+| BR    | BNNN | Jump to address NNN offset by the value in V0 |
 | RND   | CXNN | Set register VX to a randomly generated number AND'd with immediate value NN |
 | DRAW  | DXYN | Render the sprite at register I to the position (VX, VY) with N bytes of data |
 | SP    | EX9E | Skip next instruction if the key corresponding to the value of the lower 4 bits in register VX is pressed |
